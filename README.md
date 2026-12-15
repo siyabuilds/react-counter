@@ -55,10 +55,10 @@ Follow these steps to get the app up and running locally:
 4. **Start the development server**:
 
    ```bash
-   npm start
+   npm run dev
    ```
 
-   Once the app is running, open your browser and go to `http://localhost:3000` to see the counter in action.
+   Once the app is running, open the local URL shown by Vite (usually `http://localhost:5173`) to see the counter in action.
 
 ## Usage
 
@@ -77,14 +77,15 @@ The project structure is simple, designed to keep things modular and clean:
 ```
 /react-counter
 ├── /public
-│   ├── index.html
 │   ├── favicon.svg
 ├── /src
-│   ├── Counter.js
-│   ├── Header.js
-│   ├── App.js
+│   ├── Counter.jsx
+│   ├── Header.jsx
+│   ├── App.jsx
 │   ├── App.css
-│   ├── index.js
+│   ├── index.jsx
+├── index.html
+├── vite.config.mjs
 └── package.json
 ```
 
