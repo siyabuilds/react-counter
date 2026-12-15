@@ -1,7 +1,8 @@
 {
   "name": "react-counter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "A simple counter app built with React",
   "dependencies": {
     "framer-motion": "^12.23.22",
     "react": "^18.3.1",
